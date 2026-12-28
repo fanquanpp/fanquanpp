@@ -7,7 +7,7 @@
 | 项目 | 简介 | 入口 |
 | --- | --- | --- |
 | [FANDEX](https://github.com/fanquanpp/FANDEX) | 中文编程自学笔记与随身速查 | [在线学习](https://fanquanpp.github.io/FANDEX/) |
-| [Blockism · 方块主义](https://github.com/fanquanpp/blockism) | Godot 平台解谜游戏 | 仓库 |
+| [Blockism · 方块主义](https://github.com/fanquanpp/blockism) | 构成主义横版平台解谜：六位几何同伴、108 段纸城旅程 | [项目说明](https://github.com/fanquanpp/blockism#readme) |
 | [Pixel Vault](https://github.com/fanquanpp/pixel-vault) | MIT 开源、可编辑的像素素材 | [浏览素材](https://fanquanpp.github.io/pixel-vault/) |
 | [SlideForge](https://github.com/fanquanpp/slide-forge) | 多用途可编辑 PPT 模板库 | [浏览模板](https://fanquanpp.github.io/slide-forge/) |
 | [鸣依阁](https://github.com/fanquanpp/mingyige) | 洛天依音乐与美术个人站 | [访问主站](https://mingyige.pages.dev/) |
@@ -30,7 +30,7 @@
 
 已发布的独立作品，可按需维护。
 
-- [方块主义](https://github.com/fanquanpp/blockism) — 几何角色平台解谜。
+- [方块主义](https://github.com/fanquanpp/blockism) — 六位几何同伴、108 段纸城解谜旅程，另有八折共鸣与局域网竞速。当前源码持续迭代。
 - [COMPOSITION](https://github.com/fanquanpp/destijl-platformer) — 风格派平台跳跃。
 - [几何构成 3D](https://github.com/fanquanpp/destijl-compass) — 三维尺规作图。
 - [溢彩 OVERFLOW](https://github.com/fanquanpp/overflow-pigment) — 颜料混合解谜。
